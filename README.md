@@ -1,21 +1,3 @@
-Понял. Вот более человеческий вариант: проще, спокойнее, без ощущения “методички от робота”. Скриншоты оставил как места для вставки.
-
-# Домашнее задание по Kubernetes
-В этой работе я запускал приложения в Kubernetes через `Deployment`, настраивал доступ к ним через `Service`, масштабировал количество реплик и проверял работу `initContainer`.
-Работа выполнялась в Minikube.
----
-## Структура репозитория
-```text
-.
-├── README.md
-└── manifests
-    ├── task1-deployment.yaml
-    ├── task1-service.yaml
-    ├── task1-test-pod.yaml
-    ├── task2-deployment.yaml
-    └── task2-service.yaml
-
-⸻
 
 Задание 1. Deployment из двух контейнеров и доступ через Service
 
@@ -32,9 +14,9 @@
 
 Манифесты
 
-* Deployment nginx + multitool⁠￼
-* Service для приложения⁠￼
-* Pod для проверки curl⁠￼
+* Deployment nginx + multitool￼
+* Service для приложения￼
+* Pod для проверки curl￼
 
 ⸻
 
@@ -50,7 +32,6 @@ kubectl get pods -o wide
 
 На этом этапе была запущена одна реплика приложения.
 
-Скриншот:
 
 ![photo](1-1.png)
 
@@ -100,7 +81,6 @@ nginx-multitool-...   2/2   Running
 
 Значение 2/2 показывает, что в каждом Pod работают оба контейнера: nginx и multitool.
 
-Скриншот:
 
 ![photo](1-2.png)
 
@@ -176,8 +156,8 @@ Welcome to nginx!
 
 Манифесты
 
-* Deployment nginx с initContainer⁠￼
-* Service для nginx⁠￼
+* Deployment nginx с initContainer￼
+* Service для nginx￼
 
 ⸻
 
@@ -211,7 +191,6 @@ Pod находился в состоянии:
 
 nginx-init-...   0/1   Init:0/1
 
-Скриншот:
 
 ![photo](2-1.png)
 
@@ -234,7 +213,6 @@ Address: 10.110.43.115
 
 Из-за этого initContainer продолжал ждать, хотя Service уже был создан.
 
-Скриншот:
 
 ![photo](2-2.png)
 
@@ -329,4 +307,3 @@ Service nginx-init-service is available
 * создание Service;
 * проверка доступа между Pod;
 * использование initContainer для проверки условий перед запуском основного контейнера.
-

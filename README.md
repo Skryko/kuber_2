@@ -52,7 +52,7 @@ kubectl get pods -o wide
 
 Скриншот:
 
-Вставить скриншот вывода `kubectl get pods -o wide` до масштабирования.
+![photo](1-1.png)
 
 ⸻
 
@@ -102,7 +102,7 @@ nginx-multitool-...   2/2   Running
 
 Скриншот:
 
-Вставить скриншот вывода `kubectl get pods -o wide` после масштабирования.
+![photo](1-2.png)
 
 ⸻
 
@@ -154,9 +154,9 @@ kubectl exec multitool-test -- curl http://nginx-multitool-service
 
 Welcome to nginx!
 
-Скриншот:
+![photo](1-3.png)
 
-Вставить скриншот вывода команды `kubectl exec multitool-test -- curl http://nginx-multitool-service`.
+![photo](1-4.png)
 
 Это подтверждает, что доступ из одного Pod к приложению в других Pod через Service работает.
 
@@ -213,7 +213,7 @@ nginx-init-...   0/1   Init:0/1
 
 Скриншот:
 
-Вставить скриншот вывода `kubectl get pods`, где видно состояние `Init:0/1`.
+![photo](2-1.png)
 
 Такое состояние означает, что основной контейнер nginx еще не запущен. Сначала должен успешно выполниться initContainer.
 
@@ -236,7 +236,7 @@ Address: 10.110.43.115
 
 Скриншот:
 
-Вставить скриншот логов initContainer до исправления.
+![photo](2-2.png)
 
 ⸻
 
@@ -290,9 +290,7 @@ kubectl get pods
 
 nginx-init-...   1/1   Running
 
-Скриншот:
-
-Вставить скриншот вывода `kubectl get pods`, где видно состояние `1/1 Running`.
+![photo](2-3.png)
 
 Состояние 1/1 Running означает, что initContainer успешно завершился, а основной контейнер nginx запустился.
 
@@ -310,9 +308,7 @@ Name:   nginx-init-service.default.svc.cluster.local
 Address: 10.110.43.115
 Service nginx-init-service is available
 
-Скриншот:
-
-Вставить скриншот логов initContainer после успешного запуска.
+![photo](2-4.png)
 
 ⸻
 
